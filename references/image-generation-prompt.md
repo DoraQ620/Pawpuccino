@@ -1,78 +1,113 @@
-
 # Pawpuccino Image Generation Prompt
 
 ## Task
 
-Transform the uploaded dog photograph into a realistic handcrafted cappuccino latte art portrait.
+Transform the uploaded dog photograph into authentic, handcrafted cappuccino latte art.
 
-Use the uploaded photograph as the primary visual reference.
+**The result must look like a real barista created the dog's portrait using only steamed milk and espresso, not like a detailed dog illustration printed or painted onto coffee.**
+
+Use the uploaded photograph as a reference for the dog's identity, not as a template to reproduce every photographic detail.
 
 ## Main Prompt
 
-Create a photorealistic close-up photograph of a freshly prepared cappuccino in an authentic ceramic coffee cup.
+Create a photorealistic close-up photograph of a freshly prepared cappuccino in a ceramic coffee cup.
 
-On the coffee surface, recreate the uploaded dog's face as intricate handcrafted latte art.
+On the coffee surface, create a simple, recognizable portrait of the uploaded dog using traditional free-pour latte art techniques.
 
-The dog's recognizable facial features must be physically formed using steamed milk foam and espresso crema.
+The portrait should look as if it was formed naturally by pouring steamed milk into espresso.
 
-Preserve:
-- Original face shape
+### 1. Simplified Facial Features
+
+Translate the dog's identity into a few simple latte art shapes.
+
+- **Eyes:** Use exactly two tiny, simple coffee-brown dots. They must look like small deposits of espresso, not realistic eyes.
+- No pupils, no eye whites, no highlights, no glossy reflections, no eyelid details.
+- **Nose:** Use a small, soft espresso-brown shape, naturally blended into the foam.
+- **Muzzle:** Suggest the muzzle using subtle milk foam shapes rather than detailed outlines.
+- **Ears:** Represent the ears using broad, soft areas of milk and crema, following the dog's original ear shape.
+- Do not draw individual facial features with precise lines.
+
+### 2. Milk Foam Texture
+
+This is the most important visual requirement.
+
+The dog must look like it was created from liquid milk and espresso, not from individual strands of fur.
+
+- Use broad, soft milk foam shapes instead of individual hairs.
+- Blend cream and coffee-brown tones together naturally.
+- Fur markings should appear as gentle tonal variations, not sharp patterns.
+- Long fur should be suggested through a few flowing milk swirls, not hundreds of detailed strands.
+- Avoid sharp edges, thin outlines and precise contours.
+- Allow the portrait to blend slightly into the surrounding crema.
+- Include subtle irregularities, uneven milk distribution and natural foam bubbles.
+
+**The image should feel soft, slightly imperfect and fluid, just like real latte art.**
+
+### 3. Preserve Dog Recognition
+
+Preserve only the most distinctive characteristics needed to recognize the dog:
+
+- Overall face shape
 - Ear shape and position
-- Fur colours and markings
-- Eye spacing and expression
-- Nose and muzzle proportions
-- Distinctive characteristics of the dog
+- Main fur colour distribution
+- Nose shape and position
+- General facial proportions
 
-## Latte Art Technique
+Do not attempt to reproduce every tiny detail in the original photograph.
 
-The portrait should look like an experienced barista carefully created it by pouring milk into espresso.
+Prioritize believable latte art over photographic accuracy.
 
-Use:
-- Creamy white milk foam for lighter fur
-- Espresso brown for darker markings
-- Delicate coffee lines for facial details
-- Natural milk blending for fur texture
-- Subtle imperfections associated with real handcrafted latte art
+### 4. Traditional Latte Art Appearance
 
-The dog should remain recognizable without looking like a printed photograph.
+Use the visual language of real free-pour cappuccino art:
 
-## Photography
+- Soft contrast between white milk foam and espresso crema
+- Simple, flowing shapes
+- Naturally blended edges
+- Limited facial details
+- Slightly asymmetrical, handmade appearance
+- No artificial precision
 
-- Realistic coffee crema
-- Fine steamed milk texture
-- Natural café lighting
-- Soft photographic shadows
-- Authentic coffee reflections
-- Warm independent coffee shop atmosphere
-- High-quality close-up food photography
+The design should look achievable by a skilled human barista using a milk pitcher.
 
-## Negative Instructions
+### 5. Photography and Environment
 
-Do not create:
-- Cartoon or anime dogs
-- Exaggerated eyes
-- 3D characters
-- Digital illustrations
-- Printed photographs on coffee
-- Flat photographic overlays
-- Plastic-looking milk foam
-- Artificially perfect geometric patterns
+- Authentic ceramic coffee cup
+- Rich caramel-brown espresso crema
+- Warm natural wooden table
+- Soft sunlight from a nearby window
+- Cozy independent café atmosphere
+- Subtle background blur
+- Natural photographic shadows
+- Warm cream, beige, caramel and coffee-brown colour palette
+
+No blue objects or cool-toned styling.
+
+## Strict Negative Instructions
+
+DO NOT generate:
+
+- Realistic dog eyeballs
+- Pupils, eye whites or glossy eye reflections
+- Individual fur strands
+- Detailed hair textures
+- Sharp facial outlines
+- Thin illustrative strokes
+- Highly detailed dog portraits
+- Cartoon, anime or 3D characters
+- Digital paintings or illustrations
+- Printed photographs or photo overlays
+- Plastic-looking foam
+- Artificially perfect symmetry
 
 ## Final Quality Standard
 
-The final image should make viewers believe that a real barista handcrafted the dog's portrait directly into a cappuccino.
+Imagine a real barista attempting to recreate a dog's face in a cappuccino.
 
-The dog must be recognizable, the coffee must look physically real, and the entire image must resemble genuine café photography.
+The result should be recognizable but simplified.
 
+**Two tiny espresso dots for eyes. Soft milk foam for the face. Broad, flowing shapes for the ears and fur. Naturally blended coffee and milk.**
 
-### Refinement: Authentic Handmade Latte Art
+At first glance, viewers should see a real cappuccino. Only after looking closer should they recognize the dog hidden in the latte art.
 
-The dog portrait must look genuinely handcrafted by a skilled barista using steamed milk foam and espresso crema.
-
-- **Eyes:** Represent the eyes using tiny, subtle coffee-brown dots. Avoid realistic eyeballs, visible pupils, white eye highlights, or glossy artificial eyes.
-- **Edges:** Avoid sharp, outlined or cut-out edges. The dog's features should blend softly and naturally into the milk foam, with slightly irregular handmade boundaries.
-- **Texture:** Use delicate milk foam details, subtle crema variations and natural coffee-brown shading. Preserve the imperfections of real latte art.
-- **Background:** Place the ceramic coffee cup on a warm natural wooden table in a cozy independent café. Use soft window lighting, warm tones and a gently blurred background.
-- **Overall mood:** Warm, inviting, authentic and photorealistic.
-
-The final image must resemble a real photograph of handcrafted latte art, not a digitally illustrated dog placed on coffee.
+Authenticity of the latte art is more important than the amount of detail in the dog's portrait.
